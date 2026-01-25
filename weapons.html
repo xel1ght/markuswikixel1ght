@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Оружие - Markus RP</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        .info-card {
+            background: rgba(10, 10, 10, 0.7);
+            border: 1px solid rgba(255, 20, 147, 0.15);
+            border-radius: 16px;
+            padding: 2.5rem;
+            backdrop-filter: blur(10px);
+            margin-bottom: 2rem;
+            transition: all 0.3s ease;
+        }
+
+        .info-card:hover {
+            border-color: rgba(255, 20, 147, 0.3);
+            box-shadow: 0 10px 30px rgba(255, 20, 147, 0.1);
+        }
+
+        .info-header {
+            margin-bottom: 1rem;
+        }
+
+        .info-title {
+            font-size: 2rem;
+            font-weight: 700;
+            color: #fff;
+            margin: 0;
+        }
+
+        .info-text {
+            font-size: 1.1rem;
+            color: var(--text-secondary);
+            line-height: 1.6;
+            margin: 0;
+        }
+
+        .status-badges {
+            display: flex;
+            gap: 1rem;
+            margin-top: 1.5rem;
+        }
+
+        .status-badge {
+            background: rgba(20, 20, 25, 0.6);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            color: #aaa;
+            padding: 0.5rem 1rem;
+            border-radius: 8px;
+            font-size: 0.9rem;
+            font-weight: 500;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="gta-background-effects">
+        <div class="neon-light neon-light-1"></div>
+        <div class="neon-light neon-light-2"></div>
+        <div class="neon-light neon-light-3"></div>
+    </div>
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <a href="index.html" class="logo-link">
+                    <div class="logo">
+                        <div class="logo-icon">M</div>
+                        <div class="logo-text">
+                            <h1>Markus RP</h1>
+                            <span class="logo-subtitle">Вики проекта</span>
+                        </div>
+                    </div>
+                </a>
+                <nav class="nav">
+                    <a href="index.html" class="nav-link">Главная</a>
+                    <a href="index.html#categories" class="nav-link active">Категории</a>
+                    <a href="map.html" class="nav-link">Карта</a>
+                    <a href="index.html#guides" class="nav-link">Навигация</a>
+                    <a href="seasons.html" class="nav-link">События</a>
+
+                </nav>
+                <div class="header-actions">
+                    <a href="index.html#cta" class="header-button header-button-primary">Начать игру</a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main class="main">
+        <div class="container">
+            <a href="index.html" class="back-button">
+                <i class="fas fa-arrow-left"></i>
+                <span>Назад на главную</span>
+            </a>
+
+            <section class="page-hero">
+                <h1 class="page-title">Оружие</h1>
+                <p class="page-description">Весь доступный арсенал оружия</p>
+            </section>
+
+            <div class="seasons-layout">
+                <aside class="season-sidebar">
+                    <div class="categories-menu">
+                        <h3 class="categories-menu-title">Разделы</h3>
+                        <nav class="categories-menu-nav">
+                            <a href="map.html" class="category-menu-item">Карта</a>
+                            <a href="updates.html" class="category-menu-item">История изменений</a>
+                            <a href="clothing.html" class="category-menu-item">Мужская одежда</a>
+                            <a href="clothing.html" class="category-menu-item">Женская одежда</a>
+                            <a href="realestate.html" class="category-menu-item">Недвижимость</a>
+                            <a href="businesses.html" class="category-menu-item">Бизнесы</a>
+                            <a href="vehicles.html" class="category-menu-item">Транспорт</a>
+                            <a href="items.html" class="category-menu-item">Предметы</a>
+                            <a href="crafts.html" class="category-menu-item">Крафты</a>
+                            <a href="animations.html" class="category-menu-item">Анимации</a>
+                            <a href="skins.html" class="category-menu-item">Скины</a>
+                            <a href="weapons.html" class="category-menu-item active">Оружие</a>
+                        </nav>
+                    </div>
+                </aside>
+
+                <section class="season-content">
+
+                    <!-- First Info Block -->
+                    <div class="info-card">
+                        <div class="info-header">
+                            <h2 class="info-title">Арсенал</h2>
+                        </div>
+                        <p class="info-text">
+                            Характеристики, урон, скорострельность и способы получения оружия.
+                        </p>
+                    </div>
+
+                    <!-- Second Info Block (Status) -->
+                    <div class="info-card">
+                        <div class="info-header">
+                            <h2 class="info-title">Статус</h2>
+                        </div>
+                        <p class="info-text">
+                            Раздел в разработке. Скоро здесь появится полный список вооружения.
+                        </p>
+                        <div class="status-badges">
+                            <span class="status-badge">Фаза: сбор данных</span>
+                            <span class="status-badge">Обновление: ожидается</span>
+                        </div>
+                    </div>
+
+                </section>
+            </div>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <p class="footer-text">Вся информация носит ознакомительный характер и не является офертой.</p>
+            <p class="footer-copyright">© 2025 Markus RP. Розово-чёрная вселенная.</p>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+
+</html>

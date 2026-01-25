@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="ru">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -7,6 +8,7 @@
     <link rel="stylesheet" href="../css/style.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
 </head>
+
 <body>
     <div class="gta-background-effects">
         <div class="neon-light neon-light-1"></div>
@@ -16,21 +18,37 @@
     <header class="header">
         <div class="container">
             <div class="header-content">
-                <div class="logo">
-                    <h1>Markus RP <span class="wiki-badge">WIKI</span></h1>
-                </div>
+                <a href="../index.html" class="logo-link">
+                    <div class="logo">
+                        <div class="logo-icon">M</div>
+                        <div class="logo-text">
+                            <h1>Markus RP</h1>
+                            <span class="logo-subtitle">Вики проекта</span>
+                        </div>
+                    </div>
+                </a>
                 <nav class="nav">
                     <a href="../index.html" class="nav-link">Главная</a>
-                    <a href="servers.html" class="nav-link active">Серверы</a>
-                    <a href="map.html" class="nav-link">Карта</a>
-                    <a href="updates.html" class="nav-link">Обновления</a>
+                    <a href="../index.html#categories" class="nav-link">Категории</a>
+                    <a href="../map.html" class="nav-link">Карта</a>
+                    <a href="../index.html#guides" class="nav-link">Навигация</a>
+                    <a href="../seasons.html" class="nav-link">События</a>
+
                 </nav>
+                <div class="header-actions">
+                    <a href="../index.html#cta" class="header-button header-button-primary">Начать игру</a>
+                </div>
             </div>
         </div>
     </header>
 
     <main class="main">
         <div class="container">
+            <a href="../index.html" class="back-button">
+                <i class="fas fa-arrow-left"></i>
+                <span>Назад на главную</span>
+            </a>
+
             <section class="hero">
                 <h2 class="hero-title">Серверы Markus RP</h2>
                 <p class="hero-description">Список всех доступных серверов проекта</p>
@@ -46,12 +64,13 @@
 
     <footer class="footer">
         <div class="container">
-            <p class="footer-text">Вся информация, размещённая на сайте, носит исключительно ознакомительный характер и не является публичной офертой.</p>
+            <p class="footer-text">Вся информация, размещённая на сайте, носит исключительно ознакомительный характер и
+                не является публичной офертой.</p>
             <p class="footer-copyright">© 2025 Markus RP. Все права защищены.</p>
         </div>
     </footer>
 
     <script src="../js/main.js"></script>
 </body>
-</html>
 
+</html>
