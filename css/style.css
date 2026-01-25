@@ -988,6 +988,12 @@ body::after {
     gap: 1rem;
     opacity: 0.7;
     backdrop-filter: blur(10px);
+
+    /* Updated layout for flexible content */
+    position: relative;
+    min-height: 110px;
+    padding-bottom: 3rem;
+    /* Space for the badge */
 }
 
 .dev-icon {
@@ -997,12 +1003,18 @@ body::after {
 .dev-text {
     flex: 1;
     color: var(--text-secondary);
+    line-height: 1.2;
 }
 
 .dev-badge {
+    position: absolute;
+    bottom: 10px;
+    right: 1rem;
+
     background: rgba(239, 68, 68, 0.2);
     color: var(--offline-color);
     padding: 0.25rem 0.75rem;
+    white-space: nowrap;
     border-radius: 12px;
     font-size: 0.75rem;
     font-weight: 600;
@@ -1984,77 +1996,121 @@ body::after {
     margin-bottom: 1.5rem;
 }
 
-.wiki-hero-subtitle {
-    color: var(--pink-primary);
-    font-size: 0.85rem;
-    font-weight: 600;
-    letter-spacing: 1.5px;
-    text-transform: uppercase;
+
+/* Vehicles Grid Layout */
+.vehicles-table-container {
+    background: transparent !important;
+    border: none !important;
+    backdrop-filter: none !important;
 }
 
-.wiki-back-button {
-    color: var(--text-secondary);
-    border: 1px solid rgba(255, 255, 255, 0.1);
-    padding: 0.5rem 1rem;
-    border-radius: 10px;
-    text-decoration: none;
-    font-size: 0.9rem;
-    transition: all 0.3s ease;
-    background: rgba(255, 255, 255, 0.03);
-}
-
-.wiki-back-button:hover {
-    border-color: var(--pink-primary);
-    color: var(--pink-primary);
-    background: rgba(255, 20, 147, 0.05);
-}
-
-.wiki-hero-title {
-    font-size: 3rem;
-    font-weight: 800;
-    color: var(--text-color);
-    margin-bottom: 1rem;
-    line-height: 1.1;
-}
-
-.wiki-hero-description {
-    color: var(--text-secondary);
-    font-size: 1.1rem;
+.vehicles-grid-container {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1.5rem;
     margin-bottom: 2rem;
-    max-width: 800px;
-    line-height: 1.6;
 }
 
-.wiki-hero-tags {
+.vehicle-card {
+    background: #0a0b10;
+    border: 1px solid rgba(255, 20, 147, 0.1);
+    border-radius: 12px;
+    overflow: hidden;
+    transition: all 0.3s ease;
     display: flex;
-    gap: 0.75rem;
+    flex-direction: column;
 }
 
-.wiki-tag {
-    padding: 0.4rem 1rem;
-    border-radius: 10px;
-    font-weight: 500;
-    font-size: 0.9rem;
+.vehicle-card:hover {
+    border-color: rgba(255, 20, 147, 0.4);
+    box-shadow: 0 4px 20px rgba(255, 20, 147, 0.1);
+    transform: translateY(-2px);
 }
 
-.wiki-tag.primary {
-    background: rgba(255, 20, 147, 0.15);
-    color: var(--pink-secondary);
-    border: 1px solid rgba(255, 20, 147, 0.2);
-}
-
-
-.vehicle-image {
-    width: 60px;
-    height: 40px;
-    object-fit: cover;
-    border-radius: 8px;
-    margin-right: 1rem;
-    border: 1px solid rgba(255, 20, 147, 0.2);
-    vertical-align: middle;
-}
-
-.vehicle-cell {
+.vehicle-card-image-container {
+    width: 100%;
+    height: 180px;
+    background: #14151a;
     display: flex;
     align-items: center;
+    justify-content: center;
+    overflow: hidden;
+    padding: 1rem;
+}
+
+.vehicle-card-image {
+    max-width: 100%;
+    max-height: 100%;
+    object-fit: contain;
+    transition: transform 0.3s ease;
+}
+
+.vehicle-card:hover .vehicle-card-image {
+    transform: scale(1.05);
+}
+
+.vehicle-card-content {
+    padding: 1.25rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+    flex: 1;
+}
+
+.vehicle-card-title {
+    font-size: 1.1rem;
+    font-weight: 700;
+    color: #ffffff;
+    margin: 0;
+}
+
+.vehicle-card-id {
+    font-size: 0.85rem;
+    color: #888;
+    margin-bottom: 0.5rem;
+}
+
+.vehicle-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    margin-top: auto;
+}
+
+.vehicle-tag {
+    font-size: 0.75rem;
+    padding: 0.25rem 0.6rem;
+    border-radius: 6px;
+    font-weight: 600;
+}
+
+.vehicle-tag.model {
+    background: rgba(255, 20, 147, 0.15);
+    color: #ff69b4;
+    border: 1px solid rgba(255, 20, 147, 0.2);
+}
+
+.vehicle-tag.shop {
+    background: rgba(255, 255, 255, 0.05);
+    color: #aaa;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.vehicle-card-footer {
+    padding-top: 1rem;
+    margin-top: 1rem;
+    border-top: 1px solid rgba(255, 255, 255, 0.05);
+    display: flex;
+    justify-content: flex-end;
+}
+
+.vehicle-price-info {
+    font-size: 0.8rem;
+    color: #666;
+}
+
+@media (max-width: 768px) {
+    .vehicles-grid-container {
+        grid-template-columns: 1fr;
+    }
 }

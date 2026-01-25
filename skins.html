@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Скины - Markus RP</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        .skin-card {
+            background: rgba(10, 10, 10, 0.7);
+            border: 1px solid rgba(255, 20, 147, 0.15);
+            border-radius: 16px;
+            overflow: hidden;
+            transition: all 0.3s ease;
+            backdrop-filter: blur(10px);
+        }
+
+        .skin-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 30px rgba(255, 20, 147, 0.2);
+            border-color: var(--pink-primary);
+        }
+
+        .skin-image-placeholder {
+            height: 200px;
+            background: linear-gradient(135deg, #a63e68, #591d38);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #fff;
+            font-weight: 800;
+            font-size: 1.2rem;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            text-align: center;
+            padding: 1rem;
+        }
+
+        .skin-image-placeholder.preview {
+            background: linear-gradient(135deg, #591d38, #2a0e1c);
+        }
+
+        .skin-info {
+            padding: 1.5rem;
+        }
+
+        .skin-title {
+            font-size: 1.1rem;
+            font-weight: 700;
+            margin-bottom: 0.5rem;
+            color: #fff;
+        }
+
+        .skin-subtitle {
+            font-size: 0.9rem;
+            color: var(--text-secondary);
+            line-height: 1.4;
+        }
+
+        .gallery-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+            gap: 1.5rem;
+            margin-top: 2rem;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="gta-background-effects">
+        <div class="neon-light neon-light-1"></div>
+        <div class="neon-light neon-light-2"></div>
+        <div class="neon-light neon-light-3"></div>
+    </div>
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <a href="index.html" class="logo-link">
+                    <div class="logo">
+                        <div class="logo-icon">M</div>
+                        <div class="logo-text">
+                            <h1>Markus RP</h1>
+                            <span class="logo-subtitle">Вики проекта</span>
+                        </div>
+                    </div>
+                </a>
+                <nav class="nav">
+                    <a href="index.html" class="nav-link">Главная</a>
+                    <a href="index.html#categories" class="nav-link active">Категории</a>
+                    <a href="map.html" class="nav-link">Карта</a>
+                    <a href="index.html#guides" class="nav-link">Навигация</a>
+                    <a href="seasons.html" class="nav-link">События</a>
+                    <a href="index.html#cta" class="nav-link">Играть</a>
+                </nav>
+                <div class="header-actions">
+                    <a href="index.html#cta" class="header-button header-button-primary">Начать игру</a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main class="main">
+        <div class="container">
+            <a href="index.html" class="back-button">
+                <i class="fas fa-arrow-left"></i>
+                <span>Назад на главную</span>
+            </a>
+
+            <section class="page-hero">
+                <div class="page-breadcrumb">
+                    <a href="index.html" class="breadcrumb-link">Главная</a>
+                    <span class="breadcrumb-separator">→</span>
+                    <a href="index.html#categories" class="breadcrumb-link">Категории</a>
+                    <span class="breadcrumb-separator">→</span>
+                    <span class="breadcrumb-current">Скины</span>
+                </div>
+                <h1 class="page-title">Скины</h1>
+                <p class="page-description">Каталог скинов на оружие и бронежилеты</p>
+            </section>
+
+            <div class="seasons-layout">
+                <aside class="season-sidebar">
+                    <div class="categories-menu">
+                        <h3 class="categories-menu-title">Разделы</h3>
+                        <nav class="categories-menu-nav">
+                            <a href="map.html" class="category-menu-item">Карта</a>
+                            <a href="updates.html" class="category-menu-item">История изменений</a>
+                            <a href="clothing.html" class="category-menu-item">Мужская одежда</a>
+                            <a href="clothing.html" class="category-menu-item">Женская одежда</a>
+                            <a href="realestate.html" class="category-menu-item">Недвижимость</a>
+                            <a href="businesses.html" class="category-menu-item">Бизнесы</a>
+                            <a href="vehicles.html" class="category-menu-item">Транспорт</a>
+                            <a href="items.html" class="category-menu-item">Предметы</a>
+                            <a href="crafts.html" class="category-menu-item">Крафты</a>
+                            <a href="animations.html" class="category-menu-item">Анимации</a>
+                            <a href="skins.html" class="category-menu-item active">Скины</a>
+                        </nav>
+                    </div>
+                </aside>
+
+                <section class="season-content">
+                    <div class="season-card">
+                        <div class="season-header">
+                            <h2 class="season-title">Галерея заглушек</h2>
+                        </div>
+                        <p class="season-note"
+                            style="border-left: none; padding: 0; background: none; color: var(--text-secondary);">
+                            Пока нет реальных скинов — используем placeholders. Заменим их на реальные изображения,
+                            когда появятся ссылки.
+                        </p>
+
+                        <div class="gallery-grid">
+                            <!-- Placeholder #1 -->
+                            <div class="skin-card">
+                                <div class="skin-image-placeholder">
+                                    SKIN<br>PLACEHOLDER
+                                </div>
+                                <div class="skin-info">
+                                    <div class="skin-title">Placeholder #1</div>
+                                    <div class="skin-subtitle">Замените ссылку на реальный скин</div>
+                                </div>
+                            </div>
+
+                            <!-- Placeholder #2 -->
+                            <div class="skin-card">
+                                <div class="skin-image-placeholder">
+                                    SKIN<br>PLACEHOLDER
+                                </div>
+                                <div class="skin-info">
+                                    <div class="skin-title">Placeholder #2</div>
+                                    <div class="skin-subtitle">Добавьте путь к нужному файлу</div>
+                                </div>
+                            </div>
+
+                            <!-- Placeholder #3 -->
+                            <div class="skin-card">
+                                <div class="skin-image-placeholder preview">
+                                    SKIN<br>PREVIEW
+                                </div>
+                                <div class="skin-info">
+                                    <div class="skin-title">Placeholder #3</div>
+                                    <div class="skin-subtitle">Используйте как временную заглушку</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+            </div>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <p class="footer-text">Вся информация носит ознакомительный характер и не является офертой.</p>
+            <p class="footer-copyright">© 2025 Markus RP. Розово-чёрная вселенная.</p>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+
+</html>

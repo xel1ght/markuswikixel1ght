@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="ru">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -7,6 +8,7 @@
     <link rel="stylesheet" href="css/style.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
 </head>
+
 <body>
     <div class="gta-background-effects">
         <div class="neon-light neon-light-1"></div>
@@ -31,39 +33,68 @@
 
     <main class="main">
         <div class="container">
-            <a href="index.html" class="back-button">
-                <i class="fas fa-arrow-left"></i>
-                <span>Назад на главную</span>
-            </a>
-            <section class="hero">
-                <h2 class="hero-title">Бизнесы Markus RP</h2>
-                <p class="hero-description">Продвинутый вариант заработка. Выберите бизнес для покупки и начните зарабатывать!</p>
+            <section class="wiki-hero-card">
+                <div class="wiki-hero-header">
+                    <span class="wiki-hero-subtitle">НАВИГАЦИЯ</span>
+                    <a href="index.html" class="wiki-back-button">← На главную</a>
+                </div>
+                <h1 class="wiki-hero-title">Бизнесы Markus RP</h1>
+                <p class="wiki-hero-description">Продвинутый вариант заработка. Выберите бизнес для покупки и начните
+                    зарабатывать!</p>
+                <div class="wiki-hero-tags">
+                    <span class="wiki-tag primary">Бизнесы</span>
+                    <span class="wiki-tag secondary">Каталог</span>
+                </div>
             </section>
 
-            <section class="businesses-section">
-                <div class="businesses-filters">
-                    <input type="text" id="searchInput" class="search-input" placeholder="🔍 Поиск бизнеса...">
-                    <select id="sortSelect" class="sort-select">
-                        <option value="name">Сортировка: По названию</option>
-                        <option value="price-asc">Сортировка: По цене (возрастание)</option>
-                        <option value="price-desc">Сортировка: По цене (убывание)</option>
-                    </select>
+            <div class="content-layout">
+                <aside class="content-sidebar">
+                    <div class="categories-menu">
+                        <h3 class="categories-menu-title">Разделы</h3>
+                        <nav class="categories-menu-nav">
+                            <a href="map.html" class="category-menu-item">Карта</a>
+                            <a href="updates.html" class="category-menu-item">История изменений</a>
+                            <a href="clothing-male.html" class="category-menu-item">Мужская одежда</a>
+                            <a href="clothing-female.html" class="category-menu-item">Женская одежда</a>
+                            <a href="realestate.html" class="category-menu-item">Недвижимость</a>
+                            <a href="businesses.html" class="category-menu-item active">Бизнесы</a>
+                            <a href="vehicles.html" class="category-menu-item">Транспорт</a>
+                            <a href="items.html" class="category-menu-item">Предметы</a>
+                            <a href="crafts.html" class="category-menu-item">Крафты</a>
+                            <a href="animations.html" class="category-menu-item">Анимации</a>
+                            <a href="skins.html" class="category-menu-item">Скины</a>
+                        </nav>
+                    </div>
+                </aside>
+
+                <div class="content-main">
+                    <section class="businesses-section">
+                        <div class="businesses-filters">
+                            <input type="text" id="searchInput" class="search-input" placeholder="🔍 Поиск бизнеса...">
+                            <select id="sortSelect" class="sort-select">
+                                <option value="name">Сортировка: По названию</option>
+                                <option value="price-asc">Сортировка: По цене (возрастание)</option>
+                                <option value="price-desc">Сортировка: По цене (убывание)</option>
+                            </select>
+                        </div>
+                        <div class="businesses-grid" id="businessesGrid">
+                            <!-- Бизнесы будут загружены через JS -->
+                        </div>
+                    </section>
                 </div>
-                <div class="businesses-grid" id="businessesGrid">
-                    <!-- Бизнесы будут загружены через JS -->
-                </div>
-            </section>
+            </div>
         </div>
     </main>
 
     <footer class="footer">
         <div class="container">
-            <p class="footer-text">Вся информация, размещённая на сайте, носит исключительно ознакомительный характер и не является публичной офертой.</p>
+            <p class="footer-text">Вся информация, размещённая на сайте, носит исключительно ознакомительный характер и
+                не является публичной офертой.</p>
             <p class="footer-copyright">© 2025 Markus RP. Все права защищены.</p>
         </div>
     </footer>
 
     <script src="js/businesses.js"></script>
 </body>
-</html>
 
+</html>
